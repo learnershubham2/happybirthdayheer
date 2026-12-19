@@ -1581,7 +1581,7 @@ addEventListener("keydown", e => {
     for (let k = 0; k < 16; k++) petals += `<i class="pt b" style="--r:${k * 22.5 + 11}deg"></i>`;
     for (let k = 0; k < 16; k++) petals += `<i class="pt" style="--r:${k * 22.5}deg"></i>`;
     const h = 70 + ((i * 47) % 100), d = (3.2 + (i * 0.37) % 2).toFixed(2);
-    return `<button type="button" class="sf" data-i="${i}" style="--h:${h}px;--d:${d}s" aria-label="sunflower ${i + 1}, open photo"><span class="stem"></span><span class="hd"><span class="sw">${petals}<span class="disc"><img src="${esc(p.thumb || p.src.replace(/\/([^/]+)$/, "/t/$1"))}" data-full="${esc(p.src)}" alt="" loading="lazy" data-n="${i + 1}"></span></span></span></button>`;
+    return `<button type="button" class="sf" data-i="${i}" style="--h:${h}px;--d:${d}s" aria-label="sunflower ${i + 1}, open photo"><span class="stem"></span><span class="hd"><span class="sw">${petals}<span class="disc"><img src="${esc(p.thumb || ("t/" + p.src.split("/").pop()))}" data-full="${esc(p.src)}" alt="" loading="lazy" data-n="${i + 1}"></span></span></span></button>`;
   }).join("");
   const flowers = [...row.querySelectorAll(".sf")];
   // a photo that fails to load is retried a few times (lots load at once), then the full photo is tried, and only then a placeholder
