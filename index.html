@@ -669,7 +669,7 @@ footer{padding:40px 18px 60px;text-align:center;color:var(--soft);font-size:15px
       <div class="phone" aria-label="Our first chat, replayed">
         <div class="ph-top">
           <svg class="ic" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          <button class="storyring" id="storyring" aria-label="View story"><img class="av" src="photos/began-avatar.jpg" alt=""></button>
+          <button class="storyring" id="storyring" aria-label="View story"><img class="av" src="began-avatar.jpg" alt=""></button>
           <div class="who"><b>🌻🌻</b><small id="bhandle1"></small></div>
           <svg class="ic" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
           <svg class="ic" viewBox="0 0 24 24"><rect x="3" y="6" width="13" height="12" rx="3" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M16 10l5-3v10l-5-3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
@@ -679,7 +679,7 @@ footer{padding:40px 18px 60px;text-align:center;color:var(--soft);font-size:15px
       </div>
       <article class="igpost">
         <header><button class="storyring" id="mystoryring" aria-label="View Shubham's story"><span class="av ini" id="bini"></span></button><div><b id="bme2"></b> <span class="with">with</span> <b id="bhandle2"></b><small id="bplace"></small></div><span class="dots">•••</span></header>
-        <div class="igimg" id="igimg"><img src="photos/began.jpg" alt="Screenshot of our first DMs" draggable="false"><span class="bigheart" id="bigheart">♥</span></div>
+        <div class="igimg" id="igimg"><img src="began.jpg" alt="Screenshot of our first DMs" draggable="false"><span class="bigheart" id="bigheart">♥</span></div>
         <div class="igact">
           <button id="like" aria-label="Like" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.4-9-8.6C1.6 8.3 3.5 5 6.8 5c2 0 3.4 1.1 5.2 3 1.8-1.9 3.2-3 5.2-3 3.3 0 5.2 3.3 3.8 6.4-2 4.2-9 8.6-9 8.6z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></button>
           <button aria-label="Comment" id="cmtbtn"><svg viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-3.3-6.5A8 8 0 0 1 20 12zm0 0v8l-3.5-2.2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></button>
@@ -1018,7 +1018,7 @@ footer{padding:40px 18px 60px;text-align:center;color:var(--soft);font-size:15px
 <div class="storyv" id="storyv" role="dialog" aria-modal="true" aria-label="Story" hidden>
   <div class="sv-card" id="svcard">
     <div class="sv-bars" id="svbars"></div>
-    <div class="sv-head"><img class="av" id="svav" src="photos/began-avatar.jpg" alt=""><span class="av ini" id="svini" hidden></span><b id="svname"></b><small id="svtime"></small><button class="sv-x" id="svx" aria-label="Close story">✕</button></div>
+    <div class="sv-head"><img class="av" id="svav" src="began-avatar.jpg" alt=""><span class="av ini" id="svini" hidden></span><b id="svname"></b><small id="svtime"></small><button class="sv-x" id="svx" aria-label="Close story">✕</button></div>
     <div class="sv-media" id="svmedia"></div>
     <p class="sv-text" id="svtext"></p><p class="sv-sub" id="svsub"></p>
     <button class="sv-tap l" id="svprev" aria-label="Previous"></button><button class="sv-tap r" id="svnext" aria-label="Next"></button>
@@ -1085,11 +1085,11 @@ const CONFIG = {
     88: "almost…",
     99: "okay okay"
   },
-  // tapping an e opens a photo. heart e's (the ones with a little ♥) show baby photos from photos/smol,
-  // every other e shows a photo from photos/solo. files are named solo01.jpg, smol01.jpg …
-  // photos/ecrop holds copies cropped + zoomed around her face (originals stay in photos/solo and photos/smol)
-  eSolo: { folder: "photos/ecrop/solo", count: 77, skip: [44] },
-  eSmol: { folder: "photos/ecrop/smol", count: 10, skip: [] },
+  // tapping an e opens a photo. heart e's (the ones with a little ♥) show baby photos from smol,
+  // every other e shows a photo from solo. files are named solo01.jpg, smol01.jpg …
+  // ecrop holds copies cropped + zoomed around her face (originals stay in solo and smol)
+  eSolo: { folder: "ecrop/solo", count: 77, skip: [44] },
+  eSmol: { folder: "ecrop/smol", count: 10, skip: [] },
   tagline: "to my no.1, the cutest kindest being in this world.",
   introText: "a little something for you… tap to open",
 
@@ -1104,15 +1104,15 @@ const CONFIG = {
       { me: true, t: "no no me toh ese hi puch rha tha" }
     ],
     later: "3 years later…",
-    // her story: tap her profile pic in the chat. the photo lives at photos/story/story1.jpg
+    // her story: tap her profile pic in the chat. the photo lives at story/story1.jpg
     story: [
-      { src: "photos/story/story3.jpg", time: "13 Jul 2023", text: "the prettiest you've ever looked" },
-      { src: "photos/story/story1.jpg", time: "13 Jul 2023", text: "my fav photoooo" }
+      { src: "story/story3.jpg", time: "13 Jul 2023", text: "the prettiest you've ever looked" },
+      { src: "story/story1.jpg", time: "13 Jul 2023", text: "my fav photoooo" }
     ],
     // your story: tap the "S" picture on the post
     myStory: [
-      { src: "photos/story/story2.jpg", time: "13 Jul 2023", text: "thighss🥵" },
-      { src: "photos/story/story4.jpg", time: "22 Jan 2025", text: "cleavage...", caption: "p.s. i revisit this post every day🥰" }
+      { src: "story/story2.jpg", time: "13 Jul 2023", text: "thighss🥵" },
+      { src: "story/story4.jpg", time: "22 Jan 2025", text: "cleavage...", caption: "p.s. i revisit this post every day🥰" }
     ],
     now: [
       { me: true, t: "ok confession: I wanted to judge you from your music taste 😭" },
@@ -1178,86 +1178,86 @@ const CONFIG = {
   sunflowers: {
     title: "My sunflower field",
     sub: "Sunflowers always turn to face the sun. Move the sun around and watch them. Tap any flower to see what it's been holding.",
-    // one line per photo. caption is optional. the round picture in the flower comes from photos/sunflowers/t/
+    // one line per photo. caption is optional. the round picture in the flower comes from sunflowers/t/
     photos: [
-      { src: "photos/sunflowers/1.jpg", caption: "" },
-      { src: "photos/sunflowers/3.jpg", caption: "" },
-      { src: "photos/sunflowers/4.jpg", caption: "" },
-      { src: "photos/sunflowers/5.jpg", caption: "" },
-      { src: "photos/sunflowers/6.jpg", caption: "" },
-      { src: "photos/sunflowers/7.jpg", caption: "" },
-      { src: "photos/sunflowers/8.jpg", caption: "" },
-      { src: "photos/sunflowers/9.jpg", caption: "" },
-      { src: "photos/sunflowers/10.jpg", caption: "" },
-      { src: "photos/sunflowers/11.jpg", caption: "" },
-      { src: "photos/sunflowers/12.jpg", caption: "" },
-      { src: "photos/sunflowers/13.jpg", caption: "" },
-      { src: "photos/sunflowers/14.jpg", caption: "" },
-      { src: "photos/sunflowers/15.jpg", caption: "" },
-      { src: "photos/sunflowers/16.jpg", caption: "" },
-      { src: "photos/sunflowers/17.jpg", caption: "" },
-      { src: "photos/sunflowers/18.jpg", caption: "" },
-      { src: "photos/sunflowers/19.jpg", caption: "" },
-      { src: "photos/sunflowers/20.jpg", caption: "" },
-      { src: "photos/sunflowers/21.jpg", caption: "" },
-      { src: "photos/sunflowers/22.jpg", caption: "" },
-      { src: "photos/sunflowers/23.jpg", caption: "" },
-      { src: "photos/sunflowers/24.jpg", caption: "" },
-      { src: "photos/sunflowers/25.jpg", caption: "" },
-      { src: "photos/sunflowers/26.jpg", caption: "" },
-      { src: "photos/sunflowers/27.jpg", caption: "" },
-      { src: "photos/sunflowers/28.jpg", caption: "" },
-      { src: "photos/sunflowers/29.jpg", caption: "" },
-      { src: "photos/sunflowers/30.jpg", caption: "" },
-      { src: "photos/sunflowers/31.jpg", caption: "" },
-      { src: "photos/sunflowers/32.jpg", caption: "" },
-      { src: "photos/sunflowers/33.jpg", caption: "" },
-      { src: "photos/sunflowers/34.jpg", caption: "" },
-      { src: "photos/sunflowers/35.jpg", caption: "" },
-      { src: "photos/sunflowers/36.jpg", caption: "" },
-      { src: "photos/sunflowers/37.jpg", caption: "" },
-      { src: "photos/sunflowers/38.jpg", caption: "" },
-      { src: "photos/sunflowers/39.jpg", caption: "" },
-      { src: "photos/sunflowers/40.jpg", caption: "" },
-      { src: "photos/sunflowers/41.jpg", caption: "" },
-      { src: "photos/sunflowers/42.jpg", caption: "" },
-      { src: "photos/sunflowers/43.jpg", caption: "" },
-      { src: "photos/sunflowers/44.jpg", caption: "" },
-      { src: "photos/sunflowers/45.jpg", caption: "" },
-      { src: "photos/sunflowers/46.jpg", caption: "" },
-      { src: "photos/sunflowers/47.jpg", caption: "" },
-      { src: "photos/sunflowers/48.jpg", caption: "" },
-      { src: "photos/sunflowers/49.jpg", caption: "" },
-      { src: "photos/sunflowers/50.jpg", caption: "" },
-      { src: "photos/sunflowers/51.jpg", caption: "" },
-      { src: "photos/sunflowers/52.jpg", caption: "" },
-      { src: "photos/sunflowers/53.jpg", caption: "" },
-      { src: "photos/sunflowers/54.jpg", caption: "" },
-      { src: "photos/sunflowers/55.jpg", caption: "" },
-      { src: "photos/sunflowers/56.jpg", caption: "" },
-      { src: "photos/sunflowers/57.jpg", caption: "" },
-      { src: "photos/sunflowers/58.jpg", caption: "" },
-      { src: "photos/sunflowers/59.jpg", caption: "" },
-      { src: "photos/sunflowers/60.jpg", caption: "" },
-      { src: "photos/sunflowers/61.jpg", caption: "" },
-      { src: "photos/sunflowers/62.jpg", caption: "" },
-      { src: "photos/sunflowers/63.jpg", caption: "" },
-      { src: "photos/sunflowers/64.jpg", caption: "" },
-      { src: "photos/sunflowers/65.jpg", caption: "" },
-      { src: "photos/sunflowers/66.jpg", caption: "" },
-      { src: "photos/sunflowers/67.jpg", caption: "" }
+      { src: "sunflowers/1.jpg", caption: "" },
+      { src: "sunflowers/3.jpg", caption: "" },
+      { src: "sunflowers/4.jpg", caption: "" },
+      { src: "sunflowers/5.jpg", caption: "" },
+      { src: "sunflowers/6.jpg", caption: "" },
+      { src: "sunflowers/7.jpg", caption: "" },
+      { src: "sunflowers/8.jpg", caption: "" },
+      { src: "sunflowers/9.jpg", caption: "" },
+      { src: "sunflowers/10.jpg", caption: "" },
+      { src: "sunflowers/11.jpg", caption: "" },
+      { src: "sunflowers/12.jpg", caption: "" },
+      { src: "sunflowers/13.jpg", caption: "" },
+      { src: "sunflowers/14.jpg", caption: "" },
+      { src: "sunflowers/15.jpg", caption: "" },
+      { src: "sunflowers/16.jpg", caption: "" },
+      { src: "sunflowers/17.jpg", caption: "" },
+      { src: "sunflowers/18.jpg", caption: "" },
+      { src: "sunflowers/19.jpg", caption: "" },
+      { src: "sunflowers/20.jpg", caption: "" },
+      { src: "sunflowers/21.jpg", caption: "" },
+      { src: "sunflowers/22.jpg", caption: "" },
+      { src: "sunflowers/23.jpg", caption: "" },
+      { src: "sunflowers/24.jpg", caption: "" },
+      { src: "sunflowers/25.jpg", caption: "" },
+      { src: "sunflowers/26.jpg", caption: "" },
+      { src: "sunflowers/27.jpg", caption: "" },
+      { src: "sunflowers/28.jpg", caption: "" },
+      { src: "sunflowers/29.jpg", caption: "" },
+      { src: "sunflowers/30.jpg", caption: "" },
+      { src: "sunflowers/31.jpg", caption: "" },
+      { src: "sunflowers/32.jpg", caption: "" },
+      { src: "sunflowers/33.jpg", caption: "" },
+      { src: "sunflowers/34.jpg", caption: "" },
+      { src: "sunflowers/35.jpg", caption: "" },
+      { src: "sunflowers/36.jpg", caption: "" },
+      { src: "sunflowers/37.jpg", caption: "" },
+      { src: "sunflowers/38.jpg", caption: "" },
+      { src: "sunflowers/39.jpg", caption: "" },
+      { src: "sunflowers/40.jpg", caption: "" },
+      { src: "sunflowers/41.jpg", caption: "" },
+      { src: "sunflowers/42.jpg", caption: "" },
+      { src: "sunflowers/43.jpg", caption: "" },
+      { src: "sunflowers/44.jpg", caption: "" },
+      { src: "sunflowers/45.jpg", caption: "" },
+      { src: "sunflowers/46.jpg", caption: "" },
+      { src: "sunflowers/47.jpg", caption: "" },
+      { src: "sunflowers/48.jpg", caption: "" },
+      { src: "sunflowers/49.jpg", caption: "" },
+      { src: "sunflowers/50.jpg", caption: "" },
+      { src: "sunflowers/51.jpg", caption: "" },
+      { src: "sunflowers/52.jpg", caption: "" },
+      { src: "sunflowers/53.jpg", caption: "" },
+      { src: "sunflowers/54.jpg", caption: "" },
+      { src: "sunflowers/55.jpg", caption: "" },
+      { src: "sunflowers/56.jpg", caption: "" },
+      { src: "sunflowers/57.jpg", caption: "" },
+      { src: "sunflowers/58.jpg", caption: "" },
+      { src: "sunflowers/59.jpg", caption: "" },
+      { src: "sunflowers/60.jpg", caption: "" },
+      { src: "sunflowers/61.jpg", caption: "" },
+      { src: "sunflowers/62.jpg", caption: "" },
+      { src: "sunflowers/63.jpg", caption: "" },
+      { src: "sunflowers/64.jpg", caption: "" },
+      { src: "sunflowers/65.jpg", caption: "" },
+      { src: "sunflowers/66.jpg", caption: "" },
+      { src: "sunflowers/67.jpg", caption: "" }
     ]
   },
 
   photos: [
     // one memory per penguin (in the same order as "penguins" below). title + story show beside the photo.
     // a memory can be a video instead: give it "video" (and a "src" picture as its cover)
-    { src: "photos/pen/insecurities.jpg", caption: "p.s. good pillow", title: "Intimacy", story: "Thank you heer, for letting me be me around you heer. I'll always know how much it bothers you, and how much you let go of your boundaries for me. I love u for that cutie. I'll never ever be more comfortable and relaxed anywhere except when i'm hugging you or in your arms heer. It forms so much of a reason why I'll always want to, you know, cuddle with you when we sleep together. Thanks for replacing my hug-pillow when you're with me. Thanks for letting me hold your hand. I wish you knew how much it meant to me (if you do lemme know). Sorry for suffocating you. You dont even know how much I've cried while being in your arms coz i never let you know. Just thanks for providing me with intimacy heer." },
-    { src: "photos/pen/cigs.jpg", caption: "", title: "the cigs", story: "This okay hehe. Ms smokey smokerson who cannot digest even one cigarette but will still smoke just because i want you to. I love you for that. And you already know how much i like girls who smoke ehhe. So thanks for satisfying my fetish cutie (kidding). I love that you think of me ki i need company and u smoke and you also allowed for photos while you were holding the cig so yaay. you provided me with the coolest photos I've ever taken. You know I can literally flex those 🥰." },
-    { src: "photos/pen/convos.jpg", video: "photos/pen/convos.mp4", caption: "", title: "Us", story: "May it be text, us alone hanging out, our houses, sangat or us in events with people. We always have us and we'll always be us even around people. i dont care who's around us, in any fucking room the first person I'd like to talk to is you heer. Ik im not that good at showing it in actions but believe it please." },
-    { src: "photos/pen/love.jpg", caption: "", title: "love", story: "Love. I love you [so] much heer. I think you know how much i do but do not realise it sometimes. I love you for who you are. I love who you are. I love you more than you'll ever ever know. There's so so much more that I want to let you know but it will seem like something else so... But I adore you heer I love every part of you and I dont feel like any of your insecurities are even insecurities. Theres nothing I'd ever change about you. You are literally the bestest friend I had, have and will ever ever have. I know that heer to my core. My heart knows it." },
-    { src: "photos/pen/trust.jpg", caption: "", title: "trust (and the pointy shoulder)", story: "Trust is the greatest pillar of what we have. The trust we have is so essential heer because it forms the most integral part and allows everything that has happened and is to be happened and it is not limited to just the bt stuff. im most thankful for you for being someone you can put trust in and I thank you for being someone who I can trust my life with too heer. You've saved my life so many times. Trust me, I would not have lived this far if it wasnt for your words. Thank you for putting your trust in my pointy shoulders to console you." },
-    { src: "photos/pen/coolest.jpg", caption: "", title: "the coolest", story: "Coolest. This is the happy part. We are the coolest duo ever heer. I mean have you ever seen an ugly guy with the prettiest woman? hehe but yes I mean we can write our simple journey with golden words heer. But I genuinely dont think there are any two people that can have as much fun as us. And I give all credits to you. Thanks for being you again." }
+    { src: "pen/insecurities.jpg", caption: "p.s. good pillow", title: "Intimacy", story: "Thank you heer, for letting me be me around you heer. I'll always know how much it bothers you, and how much you let go of your boundaries for me. I love u for that cutie. I'll never ever be more comfortable and relaxed anywhere except when i'm hugging you or in your arms heer. It forms so much of a reason why I'll always want to, you know, cuddle with you when we sleep together. Thanks for replacing my hug-pillow when you're with me. Thanks for letting me hold your hand. I wish you knew how much it meant to me (if you do lemme know). Sorry for suffocating you. You dont even know how much I've cried while being in your arms coz i never let you know. Just thanks for providing me with intimacy heer." },
+    { src: "pen/cigs.jpg", caption: "", title: "the cigs", story: "This okay hehe. Ms smokey smokerson who cannot digest even one cigarette but will still smoke just because i want you to. I love you for that. And you already know how much i like girls who smoke ehhe. So thanks for satisfying my fetish cutie (kidding). I love that you think of me ki i need company and u smoke and you also allowed for photos while you were holding the cig so yaay. you provided me with the coolest photos I've ever taken. You know I can literally flex those 🥰." },
+    { src: "pen/convos.jpg", video: "pen/convos.mp4", caption: "", title: "Us", story: "May it be text, us alone hanging out, our houses, sangat or us in events with people. We always have us and we'll always be us even around people. i dont care who's around us, in any fucking room the first person I'd like to talk to is you heer. Ik im not that good at showing it in actions but believe it please." },
+    { src: "pen/love.jpg", caption: "", title: "love", story: "Love. I love you [so] much heer. I think you know how much i do but do not realise it sometimes. I love you for who you are. I love who you are. I love you more than you'll ever ever know. There's so so much more that I want to let you know but it will seem like something else so... But I adore you heer I love every part of you and I dont feel like any of your insecurities are even insecurities. Theres nothing I'd ever change about you. You are literally the bestest friend I had, have and will ever ever have. I know that heer to my core. My heart knows it." },
+    { src: "pen/trust.jpg", caption: "", title: "trust (and the pointy shoulder)", story: "Trust is the greatest pillar of what we have. The trust we have is so essential heer because it forms the most integral part and allows everything that has happened and is to be happened and it is not limited to just the bt stuff. im most thankful for you for being someone you can put trust in and I thank you for being someone who I can trust my life with too heer. You've saved my life so many times. Trust me, I would not have lived this far if it wasnt for your words. Thank you for putting your trust in my pointy shoulders to console you." },
+    { src: "pen/coolest.jpg", caption: "", title: "the coolest", story: "Coolest. This is the happy part. We are the coolest duo ever heer. I mean have you ever seen an ugly guy with the prettiest woman? hehe but yes I mean we can write our simple journey with golden words heer. But I genuinely dont think there are any two people that can have as much fun as us. And I give all credits to you. Thanks for being you again." }
   ],
 
   // messages in bottles on the beach page. edit freely, add or remove bottles
@@ -1278,7 +1278,7 @@ const CONFIG = {
   openWhen: [
     {"label": "I'm not around and you need me", "title": "TEXT ME WHAT THE PROBLEM IS", "msg": "heer whatever the problem is. Im there cutie. I love you to my core and I so believe in you that you can overcome literally anything. You do not need to doubt yourself for even a second. You're the best being and whatever has happened, I for sure know that youre you and will defs think of the other person first. And I love you for that. If theres literally anything even the minorest inconvenience I am so so here heer just call me."},
     {"label": "you need a laugh", "title": "", "msg": "Should I write more korean to you? hehe but meri vomit gurl, kam kar vomit karna thoda please. Idk mujhe aur jokes nai aa rahe but a dirty one.\nWhat do you, bonnie blue and spurs ki team have in common? no. of times theyve been fucked over 🥰 you by me"},
-    {"label": "you're horny", "title": "wow mujhe text karna if youre tharki", "msg": "I can give you a whole para for this heer. You know how much I'd want to and I'd actually prefer if you ask for it but I can provide you with a whole big para of how our porn vid would go 🥰 But for now i give you the best gift I can, 3 of my fav porn links. (check your texts 😏)\nand if you need more information and dimensions of my dick bolna 🥰 my humongous d"},
+    {"label": "you're horny", "title": "wow mujhe text karna if youre tharki", "msg": "I can give you a whole para for this heer. You know how much I'd want to and I'd actually prefer if you ask for it but I can provide you with a whole big para of how our porn vid would go 🥰 But for now i give you the best gift I can, 3 of my fav porn links. (https://rajwap.cc/video/427555/june-liu-spicygum-white-asian-ffm-threesome-sharing-a-cock-and-double-bj-cum-swap-jl_049.html https://www.pornhub.org/view_video.php?viewkey=ph6168b03a0af7e https://www.pornhub.org/view_video.php?viewkey=67dd5c091008f#1)\nand if you need more information and dimensions of my dick bolna 🥰 my humongous d"},
     {"label": "you want to know what i wish for you", "title": "i wish that..", "msg": "♡ you knew how much i genuinely loved you\n♡ you see yourself from my eyes\n♡ you stop being so hard on yourself\n♡ your insecurities disappear the way they already have for me\n♡ you knew how good of a friend you are\n♡ you knew how beautiful and sexy you are\n♡ you knew how much u mean to me\n♡ you never feel alone\n♡ you can always rest your head on my pointy shoulders\n♡ every hug from me fixes at least one bad day\n♡ i get to cuddle w you everytime I sleep\n♡ I can show you the max level of love the whole time\n♡ I can help you so much more with everything in life\n♡ you get everything you've ever wished for on your birthdays\n♡ I text you back n forth this way for life\n♡ we're still this stupid together when we're 80\n♡ you wear the bikini irl and show me first 😏\n♡ your thighs stay this thick 🥵\n♡ I can text you with all my lust forever\n♡ you become more tharki\n♡ you stop pretending you aren't that tharki and don't willingly sext 🥰\n♡ i hear you moan🥰\n♡ I could fuck u🥰\n\nand the most of all is a wish that i cant even tell you unfortunately.."}
   ],
 
